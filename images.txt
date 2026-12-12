@@ -1,1 +1,1 @@
-yidadaa/chatgpt-next-web:latest
+homeassistant/home-assistant:latest
